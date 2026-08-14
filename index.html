@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Love Surprise ❤️</title>
+</head>
+
+<body>
+
+  <div id="quotes"></div>
+
+  <button onclick="showNext()">Next ❤️</button>
+
+  <script>
+    const quotes = [
+      "Nuvvu naa life lo vachina sweetest surprise ❤️",
+      "Nee smile naa favourite view 😊",
+      "Nuvvu unte ordinary moments kuda special ✨",
+      "Nee tho maatladina prathi moment precious ❤️",
+      "Nuvvu naa happiness lo oka reason 🫶",
+
+      "Nee presence chaalu, naa day better aipothundi ❤️",
+      "Nuvvu naa favourite notification 😍",
+      "Nee memories eppudu special ❤️",
+      "Nuvvu navvite chaalu, naa mood change aipothundi 😊",
+      "Nuvvu naaku chaala special 🥹❤️"
+    ];
+
+    let page = 0;
+
+    function showNext() {
+      const start = page * 5;
+      const fiveQuotes = quotes.slice(start, start + 5);
+
+      document.getElementById("quotes").innerHTML =
+        fiveQuotes.map(q => `<p>${q}</p>`).join("");
+
+      page++;
+
+      if (page === 2) {
+        document.querySelector("button").style.display = "none";
+      }
+    }
+  </script>
+
+</body>
+</html>
